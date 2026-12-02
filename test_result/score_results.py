@@ -1,23 +1,23 @@
 """Score saved diarization results stored under test_result/.
 
 Reads test_result/<test-set>/rttm/*.rttm and timings.csv, compares against the
-reference RTTMs of the selected test set (see TEST_SETS), and writes scores.csv.
+reference RTTMs of the selected test set (see benchmark_datasets.DATASETS), and
+writes scores.csv.
 """
 
 import argparse
 import csv
+import re
 from pathlib import Path
 
 from pyannote.database.util import load_rttm
 from pyannote.metrics.diarization import DiarizationErrorRate
 
-REPO_ROOT = Path(__file__).resolve().parent.parent  # this file lives in test_result/
+from benchmark_datasets import DATASETS, REPO_ROOT
+
 RESULT_ROOT = REPO_ROOT / "test_result"
 
-# test-set name -> reference RTTM directory
-TEST_SETS = {
-    "aishell4_test": REPO_ROOT / "data/test/TextGrid",
-}
+DEFAULT_TEST_SET = "aishell4_test_benchmark_speaker_3.1"
 
 
 def load_annotation(path):
@@ -36,12 +36,14 @@ def read_timings(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--test-set", default="aishell4_test", choices=sorted(TEST_SETS))
+    parser.add_argument("--test-set", default=DEFAULT_TEST_SET, choices=sorted(DATASETS))
     parser.add_argument("--collar", type=float, default=0.0)
     parser.add_argument("--skip-overlap", action="store_true")
     args = parser.parse_args()
 
-    reference_dir = TEST_SETS[args.test_set]
+    dataset = DATASETS[args.test_set]
+    reference_dir = dataset["ref_dir"]
+    ref_stem_regex = dataset["ref_stem_regex"]
     result_dir = RESULT_ROOT / args.test_set
     rttm_dir = result_dir / "rttm"
     hypothesis_paths = sorted(rttm_dir.glob("*.rttm"))
@@ -57,7 +59,8 @@ def main():
 
     for index, hypothesis_path in enumerate(hypothesis_paths, 1):
         stem = hypothesis_path.stem
-        reference_path = reference_dir / f"{stem}.rttm"
+        ref_stem = re.sub(ref_stem_regex, "", stem) if ref_stem_regex else stem
+        reference_path = reference_dir / f"{ref_stem}.rttm"
         if not reference_path.exists():
             raise SystemExit(f"missing reference RTTM for {stem}: {reference_path}")
 
