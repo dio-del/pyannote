@@ -1,0 +1,169 @@
+=== extra start 2026-12-04T17:14:53.6809694+08:00 ===
+
+--- merge_absorb aishell4_test_benchmark_speaker_3.1 thr=0.6 abs=0.2 --- 17:14:53
+device        : cuda
+threshold     : 0.6
+absorb share  : 0.2
+output        : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge_absorb\aishell4_test_benchmark_speaker_3.1\thr0.6_abs0.2\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] L_R003S01C02         speakers 7 -> 5  (['SPEAKER_02', 'SPEAKER_03', 'SPEAKER_04'] -> SPEAKER_04)
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 9 -> 7  (['SPEAKER_02', 'SPEAKER_03', 'SPEAKER_04'] -> SPEAKER_04)
+[4/20] L_R003S04C02         speakers 6 -> 6
+[5/20] L_R004S01C01         speakers 7 -> 6  (['SPEAKER_05', 'SPEAKER_06'] -> SPEAKER_06)
+[6/20] L_R004S02C01         speakers 6 -> 4  (['SPEAKER_03', 'SPEAKER_04', 'SPEAKER_05'] -> SPEAKER_05)
+[7/20] L_R004S03C01         speakers 6 -> 5  (['SPEAKER_04', 'SPEAKER_05'] -> SPEAKER_05)
+[8/20] L_R004S06C01         speakers 6 -> 6
+[9/20] M_R003S01C01         speakers 8 -> 6  (['SPEAKER_05', 'SPEAKER_06', 'SPEAKER_07'] -> SPEAKER_07)
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 5  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[12/20] M_R003S05C01         speakers 6 -> 5  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 6 -> 5  (['SPEAKER_04', 'SPEAKER_05'] -> SPEAKER_05)
+[15/20] S_R003S03C01         speakers 6 -> 5  (['SPEAKER_01', 'SPEAKER_02'] -> SPEAKER_02)
+[16/20] S_R003S04C01         speakers 6 -> 5  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[17/20] S_R004S01C01         speakers 6 -> 5  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_01)
+[18/20] S_R004S02C01         speakers 6 -> 5  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[19/20] S_R004S03C01         speakers 5 -> 5
+[20/20] S_R004S04C01         speakers 5 -> 5
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge_absorb\aishell4_test_benchmark_speaker_3.1\thr0.6_abs0.2\rttm
+elapsed: 233s
+
+--- score aishell4_test_benchmark_speaker_3.1 merge_absorb --- 17:18:46
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  5.23%  DER= 15.65%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.36%  DER= 10.22%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  5.11%  DER= 15.06%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  2.33%  DER= 11.56%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  4.55%  DER=  9.91%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  7.85%  DER= 14.65%
+[7/20] L_R004S03C01         MISS=  3.09%  FA=  4.10%  CONF=  5.75%  DER= 12.93%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  6.07%  DER=  9.84%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  2.83%  DER= 11.80%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  2.93%  DER= 11.38%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF= 15.22%  DER= 29.19%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF= 21.89%  DER= 34.03%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.38%  DER= 12.46%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  2.87%  DER= 10.64%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  1.87%  DER= 10.32%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  4.85%  DER= 15.26%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.51%  DER=  5.92%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.48%  DER=  5.51%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.05%  DER=  2.81%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.82%  DER=  4.72%
+
+MISS=3.79%  FA=3.93%  CONF=5.08%  DER=12.81%
+scores -> experiments\output\merge_absorb\aishell4_test_benchmark_speaker_3.1\thr0.6_abs0.2\scores.csv
+elapsed: 10s
+
+--- merge_absorb alimeeting_far_test_benchmark_speaker_community_1 thr=0.6 abs=0.2 --- 17:18:56
+device        : cuda
+threshold     : 0.6
+absorb share  : 0.2
+output        : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge_absorb\alimeeting_far_test_benchmark_speaker_community_1\thr0.6_abs0.2\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 4 -> 3  (['SPEAKER_01', 'SPEAKER_03'] -> SPEAKER_03)
+[3/20] R8004_M8005_MS803    speakers 4 -> 3  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[4/20] R8004_M8006_MS805    speakers 4 -> 3  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[5/20] R8005_M8007_MS806    speakers 4 -> 4
+[6/20] R8005_M8008_MS806    speakers 4 -> 3  (['SPEAKER_00', 'SPEAKER_03'] -> SPEAKER_03)
+[7/20] R8005_M8009_MS802    speakers 4 -> 3  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[8/20] R8006_M8012_MS803    speakers 4 -> 3  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 3 -> 3
+[11/20] R8008_M8016_MS808    speakers 3 -> 3
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 2
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge_absorb\alimeeting_far_test_benchmark_speaker_community_1\thr0.6_abs0.2\rttm
+elapsed: 187s
+
+--- score alimeeting_far_test_benchmark_speaker_community_1 merge_absorb --- 17:22:03
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  8.93%  DER= 21.95%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 14.47%  DER= 34.47%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 16.59%  DER= 28.55%
+[4/20] R8004_M8006_MS805    MISS= 21.33%  FA=  2.87%  CONF= 13.34%  DER= 37.53%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 10.81%  DER= 31.56%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.34%  CONF= 18.16%  DER= 29.53%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF= 15.40%  DER= 39.57%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF= 22.08%  DER= 40.41%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  3.17%  DER= 16.64%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  3.82%  DER= 19.34%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF=  4.17%  DER= 17.14%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.76%  DER= 13.15%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.61%  DER=  7.99%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.30%  DER= 11.54%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.88%  DER= 10.67%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.19%  DER=  5.56%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF=  0.71%  DER=  6.30%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.25%  DER=  7.79%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  2.02%  DER= 12.90%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.25%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=8.45%  DER=22.57%
+scores -> experiments\output\merge_absorb\alimeeting_far_test_benchmark_speaker_community_1\thr0.6_abs0.2\scores.csv
+elapsed: 16s
+
+--- vad_sweep alimeeting_far/community-1 --- 17:22:19
+VAD: segmentation-3.0 (max-over-classes score), step=2.5, thresholds=[0.3, 0.5, 0.7]
+[1/20] R8002_M8002_MS802     t0.3:  32.6 min speech  t0.5:  32.5 min speech  t0.7:  32.3 min speech
+[2/20] R8002_M8003_MS803     t0.3:  31.6 min speech  t0.5:  31.4 min speech  t0.7:  31.1 min speech
+[3/20] R8004_M8005_MS803     t0.3:  34.1 min speech  t0.5:  34.0 min speech  t0.7:  33.9 min speech
+[4/20] R8004_M8006_MS805     t0.3:  32.4 min speech  t0.5:  32.4 min speech  t0.7:  32.3 min speech
+[5/20] R8005_M8007_MS806     t0.3:  30.8 min speech  t0.5:  30.8 min speech  t0.7:  30.7 min speech
+[6/20] R8005_M8008_MS806     t0.3:  31.5 min speech  t0.5:  31.4 min speech  t0.7:  31.3 min speech
+[7/20] R8005_M8009_MS802     t0.3:  29.2 min speech  t0.5:  29.1 min speech  t0.7:  29.1 min speech
+[8/20] R8006_M8012_MS803     t0.3:  30.0 min speech  t0.5:  30.0 min speech  t0.7:  29.8 min speech
+[9/20] R8008_M8014_MS807     t0.3:  31.4 min speech  t0.5:  31.1 min speech  t0.7:  30.8 min speech
+[10/20] R8008_M8015_MS808     t0.3:  30.0 min speech  t0.5:  29.4 min speech  t0.7:  28.2 min speech
+[11/20] R8008_M8016_MS808     t0.3:  28.5 min speech  t0.5:  28.2 min speech  t0.7:  27.6 min speech
+[12/20] R8008_M8017_MS808     t0.3:  26.6 min speech  t0.5:  25.9 min speech  t0.7:  25.3 min speech
+[13/20] R8009_M8021_MS810     t0.3:  27.6 min speech  t0.5:  27.2 min speech  t0.7:  26.9 min speech
+[14/20] R8009_M8022_MS810     t0.3:  31.8 min speech  t0.5:  31.7 min speech  t0.7:  31.5 min speech
+[15/20] R8009_M8023_MS811     t0.3:  28.9 min speech  t0.5:  28.7 min speech  t0.7:  28.5 min speech
+[16/20] R8009_M8024_MS811     t0.3:  26.8 min speech  t0.5:  26.5 min speech  t0.7:  26.2 min speech
+[17/20] R8009_M8025_MS811     t0.3:  33.1 min speech  t0.5:  33.0 min speech  t0.7:  32.9 min speech
+[18/20] R8009_M8026_MS812     t0.3:  29.3 min speech  t0.5:  29.1 min speech  t0.7:  28.9 min speech
+[19/20] R8009_M8027_MS812     t0.3:  27.4 min speech  t0.5:  27.1 min speech  t0.7:  26.6 min speech
+[20/20] R8009_M8028_MS812     t0.3:  29.4 min speech  t0.5:  29.2 min speech  t0.7:  28.9 min speech
+thr 0.3  trim  pad=0.0   min_piece=0.05  sup=0.0  -> DER  19.79  (MISS  9.94 FA  4.25 CONF  5.60)
+thr 0.3  trim  pad=0.03  min_piece=0.05  sup=0.0  -> DER  19.78  (MISS  9.91 FA  4.27 CONF  5.61)
+thr 0.3  trim  pad=0.05  min_piece=0.05  sup=0.0  -> DER  19.78  (MISS  9.90 FA  4.28 CONF  5.61)
+thr 0.3  trim  pad=0.1   min_piece=0.05  sup=0.0  -> DER  19.78  (MISS  9.89 FA  4.28 CONF  5.61)
+thr 0.3  trim  pad=0.05  min_piece=0.3   sup=0.0  -> DER  20.02  (MISS 10.58 FA  4.10 CONF  5.34)
+thr 0.3  drop  pad=0.05  min_piece=0.05  sup=0.3  -> DER  19.76  (MISS  9.81 FA  4.31 CONF  5.64)
+thr 0.3  drop  pad=0.05  min_piece=0.05  sup=0.5  -> DER  19.76  (MISS  9.81 FA  4.31 CONF  5.64)
+thr 0.5  trim  pad=0.0   min_piece=0.05  sup=0.0  -> DER  19.81  (MISS 10.02 FA  4.20 CONF  5.59)
+thr 0.5  trim  pad=0.03  min_piece=0.05  sup=0.0  -> DER  19.79  (MISS  9.95 FA  4.25 CONF  5.60)
+thr 0.5  trim  pad=0.05  min_piece=0.05  sup=0.0  -> DER  19.79  (MISS  9.93 FA  4.26 CONF  5.60)
+thr 0.5  trim  pad=0.1   min_piece=0.05  sup=0.0  -> DER  19.78  (MISS  9.91 FA  4.27 CONF  5.61)
+thr 0.5  trim  pad=0.05  min_piece=0.3   sup=0.0  -> DER  20.04  (MISS 10.62 FA  4.08 CONF  5.34)
+thr 0.5  drop  pad=0.05  min_piece=0.05  sup=0.3  -> DER  19.76  (MISS  9.81 FA  4.31 CONF  5.64)
+thr 0.5  drop  pad=0.05  min_piece=0.05  sup=0.5  -> DER  19.77  (MISS  9.82 FA  4.31 CONF  5.64)
+thr 0.7  trim  pad=0.0   min_piece=0.05  sup=0.0  -> DER  20.03  (MISS 10.41 FA  4.06 CONF  5.55)
+thr 0.7  trim  pad=0.03  min_piece=0.05  sup=0.0  -> DER  19.96  (MISS 10.24 FA  4.15 CONF  5.57)
+thr 0.7  trim  pad=0.05  min_piece=0.05  sup=0.0  -> DER  19.95  (MISS 10.18 FA  4.18 CONF  5.58)
+thr 0.7  trim  pad=0.1   min_piece=0.05  sup=0.0  -> DER  19.92  (MISS 10.10 FA  4.22 CONF  5.59)
+thr 0.7  trim  pad=0.05  min_piece=0.3   sup=0.0  -> DER  20.20  (MISS 10.88 FA  4.01 CONF  5.31)
+thr 0.7  drop  pad=0.05  min_piece=0.05  sup=0.3  -> DER  19.80  (MISS  9.86 FA  4.30 CONF  5.63)
+thr 0.7  drop  pad=0.05  min_piece=0.05  sup=0.5  -> DER  19.83  (MISS  9.91 FA  4.29 CONF  5.63)
+
+-> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\deepseek-harness\vad_sweep_alimeeting_far_test_benchmark_speaker_community_1.csv
+
+best variants:
+  thr 0.3  drop  pad=0.05  min_piece=0.05  sup=0.3  DER  19.76
+  thr 0.5  drop  pad=0.05  min_piece=0.05  sup=0.3  DER  19.76
+  thr 0.3  drop  pad=0.05  min_piece=0.05  sup=0.5  DER  19.76
+  thr 0.5  drop  pad=0.05  min_piece=0.05  sup=0.5  DER  19.77
+  thr 0.3  trim  pad=0.1   min_piece=0.05  sup=0.0  DER  19.78
+  thr 0.3  trim  pad=0.05  min_piece=0.05  sup=0.0  DER  19.78
+elapsed: 355s
+=== extra done 2026-12-04T17:28:14.8442540+08:00 ===

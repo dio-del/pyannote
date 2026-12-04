@@ -1,0 +1,5 @@
+test_set,baseline_der,oracle_trim_der,oracle_snap_der,oracle_drop_der,oracle_trim_good_der
+aishell4_test_benchmark_speaker_community_1,11.21,9.0,10.01,10.85,9.37
+aishell4_test_benchmark_speaker_3.1,11.3,9.09,10.08,10.94,9.44
+alimeeting_far_test_benchmark_speaker_community_1,19.76,18.14,19.02,19.67,18.25
+alimeeting_far_test_benchmark_speaker_3.1,23.38,21.76,22.66,23.3,21.86

@@ -1,0 +1,2 @@
+# VAD interval cache (regenerable, ~0.2 MB of .npz)
+_vad_cache/

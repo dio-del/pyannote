@@ -20,6 +20,8 @@ uv run test_result/score_results.py  --test-set aishell4_test_benchmark_speaker_
 # Post-processing experiments (cheap — they operate on already-saved RTTMs)
 uv run experiments/vad_filter.py       --test-set <set> --hyp-dir <rttm dir> --mode drop --min-support 0.3
 uv run experiments/merge_clusters.py   --test-set <set> --hyp-dir <rttm dir> --threshold 0.8
+uv run experiments/merge_absorb.py     --test-set <set> --hyp-dir <rttm dir> --threshold 0.6 --absorb-share 0.2
+uv run experiments/boundary_refine.py  --test-set <set> --hyp-dir <rttm dir> --mode edge --margin-db 15
 uv run experiments/fuse_systems.py     --test-set <set> --hyp-dir <dir A> --hyp-dir <dir B> --min-votes 1
 uv run experiments/score_hypotheses.py --test-set <set> --hyp-dir <rttm dir>
 
@@ -49,6 +51,8 @@ Root-level demo scripts, one per pyannote building block:
 - `common.py` — shared helpers (repo paths, RTTM IO, waveform loading, output-directory layout); it also puts `test_result/` on `sys.path` so `benchmark_datasets` is importable.
 - `vad_filter.py` — trims or drops hypothesis turns that an independent VAD (`pyannote/voice-activity-detection`) does not support.
 - `merge_clusters.py` — merges over-split speakers using per-speaker turn embeddings and a greedy centroid-cosine threshold.
+- `merge_absorb.py` — same embedding/merge machinery, but a merge is only allowed when the smaller cluster holds at most `--absorb-share` of the file's speech, so two large, well-separated speakers are never collapsed (plain threshold merging destroys AliMeeting far).
+- `boundary_refine.py` — re-aligns turn edges to a frame-level (10 ms) energy gate; `--mode edge` only shrinks a turn, `--mode trim` re-cuts it, `--mode snap` moves both edges. Uses a per-turn adaptive threshold (`min(noise + delta_db, median - margin_db)`) because a single global threshold trims away quiet speakers.
 - `fuse_systems.py` — interval-level voting fusion of two or more hypothesis sets, after aligning each system's speaker labels to an anchor system with a Hungarian match on temporal overlap.
 - `score_hypotheses.py` — DER scoring for any hypothesis directory (used to evaluate experiment outputs).
 - `_env.py` — imports and installs `torchcodec_ffmpeg`. It must run before `torchaudio`/`pyannote.audio`, because torchaudio 2.x decodes audio through torchcodec and FLAC/WAV loading fails without the bundled ffmpeg backend. The root scripts call `torchcodec_ffmpeg.install()` inline instead.

@@ -1,0 +1,676 @@
+=== E2 start 2026-12-04T16:29:33.9497795+08:00 ===
+
+--- merge aishell4_test_benchmark_speaker_community_1 thr=0.7 --- 16:29:33
+=== E2 start 2026-12-04T16:30:27.0270409+08:00 ===
+
+--- merge aishell4_test_benchmark_speaker_community_1 thr=0.7 --- 16:30:27
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.7
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.7\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] L_R003S01C02         speakers 5 -> 5
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 6 -> 6
+[4/20] L_R003S04C02         speakers 7 -> 6  (['SPEAKER_03', 'SPEAKER_04'] -> SPEAKER_04)
+[5/20] L_R004S01C01         speakers 7 -> 7
+[6/20] L_R004S02C01         speakers 6 -> 6
+[7/20] L_R004S03C01         speakers 5 -> 5
+[8/20] L_R004S06C01         speakers 7 -> 7
+[9/20] M_R003S01C01         speakers 6 -> 6
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 6
+[12/20] M_R003S05C01         speakers 6 -> 6
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 5 -> 5
+[15/20] S_R003S03C01         speakers 6 -> 6
+[16/20] S_R003S04C01         speakers 5 -> 5
+[17/20] S_R004S01C01         speakers 5 -> 5
+[18/20] S_R004S02C01         speakers 5 -> 5
+[19/20] S_R004S03C01         speakers 6 -> 6
+[20/20] S_R004S04C01         speakers 6 -> 6
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.7\rttm
+elapsed: 197s
+
+--- score aishell4_test_benchmark_speaker_community_1 thr=0.7 --- 16:33:44
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  6.29%  DER= 16.72%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.90%  DER= 10.76%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  4.86%  DER= 14.80%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  3.98%  DER= 13.21%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  1.79%  DER=  7.16%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  4.89%  DER= 11.69%
+[7/20] L_R004S03C01         MISS=  3.08%  FA=  4.10%  CONF=  6.04%  DER= 13.22%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  0.24%  DER=  4.00%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  2.89%  DER= 11.85%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  3.14%  DER= 11.59%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF=  4.65%  DER= 18.62%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF=  4.18%  DER= 16.31%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.17%  DER= 12.25%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  2.89%  DER= 10.66%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  3.81%  DER= 12.26%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  5.09%  DER= 15.51%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.52%  DER=  5.93%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.47%  DER=  5.51%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.23%  DER=  2.99%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.80%  DER=  4.69%
+
+MISS=3.79%  FA=3.93%  CONF=3.41%  DER=11.13%
+scores -> experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.7\scores.csv
+elapsed: 7s
+
+--- merge aishell4_test_benchmark_speaker_community_1 thr=0.8 --- 16:33:51
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.8
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.8\rttm
+[1/20] L_R003S01C02         speakers 5 -> 5
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 6 -> 6
+[4/20] L_R003S04C02         speakers 7 -> 7
+[5/20] L_R004S01C01         speakers 7 -> 7
+[6/20] L_R004S02C01         speakers 6 -> 6
+[7/20] L_R004S03C01         speakers 5 -> 5
+[8/20] L_R004S06C01         speakers 7 -> 7
+[9/20] M_R003S01C01         speakers 6 -> 6
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 6
+[12/20] M_R003S05C01         speakers 6 -> 6
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 5 -> 5
+[15/20] S_R003S03C01         speakers 6 -> 6
+[16/20] S_R003S04C01         speakers 5 -> 5
+[17/20] S_R004S01C01         speakers 5 -> 5
+[18/20] S_R004S02C01         speakers 5 -> 5
+[19/20] S_R004S03C01         speakers 6 -> 6
+[20/20] S_R004S04C01         speakers 6 -> 6
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.8\rttm
+elapsed: 165s
+
+--- score aishell4_test_benchmark_speaker_community_1 thr=0.8 --- 16:36:36
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  6.29%  DER= 16.72%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.90%  DER= 10.76%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  4.86%  DER= 14.80%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  5.70%  DER= 14.93%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  1.79%  DER=  7.16%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  4.89%  DER= 11.69%
+[7/20] L_R004S03C01         MISS=  3.08%  FA=  4.10%  CONF=  6.04%  DER= 13.22%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  0.24%  DER=  4.00%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  2.89%  DER= 11.85%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  3.14%  DER= 11.59%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF=  4.65%  DER= 18.62%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF=  4.18%  DER= 16.31%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.17%  DER= 12.25%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  2.89%  DER= 10.66%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  3.81%  DER= 12.26%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  5.09%  DER= 15.51%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.52%  DER=  5.93%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.47%  DER=  5.51%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.23%  DER=  2.99%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.80%  DER=  4.69%
+
+MISS=3.79%  FA=3.93%  CONF=3.49%  DER=11.21%
+scores -> experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.8\scores.csv
+elapsed: 9s
+
+--- merge aishell4_test_benchmark_speaker_community_1 thr=0.9 --- 16:36:45
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.9
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.9\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] L_R003S01C02         speakers 5 -> 5
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 6 -> 6
+[4/20] L_R003S04C02         speakers 7 -> 7
+[5/20] L_R004S01C01         speakers 7 -> 7
+[6/20] L_R004S02C01         speakers 6 -> 6
+[7/20] L_R004S03C01         speakers 5 -> 5
+[8/20] L_R004S06C01         speakers 7 -> 7
+[9/20] M_R003S01C01         speakers 6 -> 6
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 6
+[12/20] M_R003S05C01         speakers 6 -> 6
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 5 -> 5
+[15/20] S_R003S03C01         speakers 6 -> 6
+[16/20] S_R003S04C01         speakers 5 -> 5
+[17/20] S_R004S01C01         speakers 5 -> 5
+[18/20] S_R004S02C01         speakers 5 -> 5
+[19/20] S_R004S03C01         speakers 6 -> 6
+[20/20] S_R004S04C01         speakers 6 -> 6
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.9\rttm
+elapsed: 203s
+
+--- score aishell4_test_benchmark_speaker_community_1 thr=0.9 --- 16:40:07
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  6.29%  DER= 16.72%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.90%  DER= 10.76%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  4.86%  DER= 14.80%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  5.70%  DER= 14.93%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  1.79%  DER=  7.16%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  4.89%  DER= 11.69%
+[7/20] L_R004S03C01         MISS=  3.08%  FA=  4.10%  CONF=  6.04%  DER= 13.22%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  0.24%  DER=  4.00%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  2.89%  DER= 11.85%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  3.14%  DER= 11.59%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF=  4.65%  DER= 18.62%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF=  4.18%  DER= 16.31%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.17%  DER= 12.25%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  2.89%  DER= 10.66%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  3.81%  DER= 12.26%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  5.09%  DER= 15.51%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.52%  DER=  5.93%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.47%  DER=  5.51%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.23%  DER=  2.99%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.80%  DER=  4.69%
+
+MISS=3.79%  FA=3.93%  CONF=3.49%  DER=11.21%
+scores -> experiments\output\merge\aishell4_test_benchmark_speaker_community_1\thr0.9\scores.csv
+elapsed: 10s
+
+--- merge aishell4_test_benchmark_speaker_3.1 thr=0.7 --- 16:40:17
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.7
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.7\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] L_R003S01C02         speakers 7 -> 7
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 9 -> 8  (['SPEAKER_03', 'SPEAKER_04'] -> SPEAKER_04)
+[4/20] L_R003S04C02         speakers 6 -> 6
+[5/20] L_R004S01C01         speakers 7 -> 7
+[6/20] L_R004S02C01         speakers 6 -> 6
+[7/20] L_R004S03C01         speakers 6 -> 5  (['SPEAKER_04', 'SPEAKER_05'] -> SPEAKER_05)
+[8/20] L_R004S06C01         speakers 6 -> 6
+[9/20] M_R003S01C01         speakers 8 -> 7  (['SPEAKER_06', 'SPEAKER_07'] -> SPEAKER_07)
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 6
+[12/20] M_R003S05C01         speakers 6 -> 6
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 6 -> 6
+[15/20] S_R003S03C01         speakers 6 -> 5  (['SPEAKER_01', 'SPEAKER_02'] -> SPEAKER_02)
+[16/20] S_R003S04C01         speakers 6 -> 5  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[17/20] S_R004S01C01         speakers 6 -> 5  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_01)
+[18/20] S_R004S02C01         speakers 6 -> 6
+[19/20] S_R004S03C01         speakers 5 -> 5
+[20/20] S_R004S04C01         speakers 5 -> 5
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.7\rttm
+elapsed: 196s
+
+--- score aishell4_test_benchmark_speaker_3.1 thr=0.7 --- 16:43:33
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  4.49%  DER= 14.92%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.36%  DER= 10.22%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  5.59%  DER= 15.53%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  2.33%  DER= 11.56%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  1.60%  DER=  6.96%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  4.73%  DER= 11.52%
+[7/20] L_R004S03C01         MISS=  3.09%  FA=  4.10%  CONF=  5.75%  DER= 12.93%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  6.07%  DER=  9.84%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  3.73%  DER= 12.69%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  2.93%  DER= 11.38%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF=  4.90%  DER= 18.86%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF=  4.07%  DER= 16.21%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.38%  DER= 12.46%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  3.14%  DER= 10.91%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  1.87%  DER= 10.32%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  4.85%  DER= 15.26%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.51%  DER=  5.92%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.59%  DER=  5.63%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.05%  DER=  2.81%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.82%  DER=  4.72%
+
+MISS=3.79%  FA=3.93%  CONF=3.44%  DER=11.16%
+scores -> experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.7\scores.csv
+elapsed: 10s
+
+--- merge aishell4_test_benchmark_speaker_3.1 thr=0.8 --- 16:43:43
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.8
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.8\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] L_R003S01C02         speakers 7 -> 7
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 9 -> 9
+[4/20] L_R003S04C02         speakers 6 -> 6
+[5/20] L_R004S01C01         speakers 7 -> 7
+[6/20] L_R004S02C01         speakers 6 -> 6
+[7/20] L_R004S03C01         speakers 6 -> 6
+[8/20] L_R004S06C01         speakers 6 -> 6
+[9/20] M_R003S01C01         speakers 8 -> 8
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 6
+[12/20] M_R003S05C01         speakers 6 -> 6
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 6 -> 6
+[15/20] S_R003S03C01         speakers 6 -> 6
+[16/20] S_R003S04C01         speakers 6 -> 5  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[17/20] S_R004S01C01         speakers 6 -> 6
+[18/20] S_R004S02C01         speakers 6 -> 6
+[19/20] S_R004S03C01         speakers 5 -> 5
+[20/20] S_R004S04C01         speakers 5 -> 5
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.8\rttm
+elapsed: 225s
+
+--- score aishell4_test_benchmark_speaker_3.1 thr=0.8 --- 16:47:28
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  4.49%  DER= 14.92%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.36%  DER= 10.22%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  7.15%  DER= 17.09%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  2.33%  DER= 11.56%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  1.60%  DER=  6.96%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  4.73%  DER= 11.52%
+[7/20] L_R004S03C01         MISS=  3.09%  FA=  4.10%  CONF=  5.07%  DER= 12.25%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  6.07%  DER=  9.84%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  4.04%  DER= 13.00%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  2.93%  DER= 11.38%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF=  4.90%  DER= 18.86%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF=  4.07%  DER= 16.21%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.38%  DER= 12.46%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  3.14%  DER= 10.91%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  2.44%  DER= 10.89%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  4.85%  DER= 15.26%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.96%  DER=  6.37%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.59%  DER=  5.63%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.05%  DER=  2.81%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.82%  DER=  4.72%
+
+MISS=3.79%  FA=3.93%  CONF=3.55%  DER=11.28%
+scores -> experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.8\scores.csv
+elapsed: 12s
+
+--- merge aishell4_test_benchmark_speaker_3.1 thr=0.9 --- 16:47:40
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.9
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.9\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] L_R003S01C02         speakers 7 -> 7
+[2/20] L_R003S02C02         speakers 6 -> 6
+[3/20] L_R003S03C02         speakers 9 -> 9
+[4/20] L_R003S04C02         speakers 6 -> 6
+[5/20] L_R004S01C01         speakers 7 -> 7
+[6/20] L_R004S02C01         speakers 6 -> 6
+[7/20] L_R004S03C01         speakers 6 -> 6
+[8/20] L_R004S06C01         speakers 6 -> 6
+[9/20] M_R003S01C01         speakers 8 -> 8
+[10/20] M_R003S02C01         speakers 6 -> 6
+[11/20] M_R003S04C01         speakers 6 -> 6
+[12/20] M_R003S05C01         speakers 6 -> 6
+[13/20] S_R003S01C01         speakers 5 -> 5
+[14/20] S_R003S02C01         speakers 6 -> 6
+[15/20] S_R003S03C01         speakers 6 -> 6
+[16/20] S_R003S04C01         speakers 6 -> 6
+[17/20] S_R004S01C01         speakers 6 -> 6
+[18/20] S_R004S02C01         speakers 6 -> 6
+[19/20] S_R004S03C01         speakers 5 -> 5
+[20/20] S_R004S04C01         speakers 5 -> 5
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.9\rttm
+elapsed: 250s
+
+--- score aishell4_test_benchmark_speaker_3.1 thr=0.9 --- 16:51:50
+[1/20] L_R003S01C02         MISS=  4.58%  FA=  5.84%  CONF=  4.49%  DER= 14.92%
+[2/20] L_R003S02C02         MISS=  3.45%  FA=  3.41%  CONF=  3.36%  DER= 10.22%
+[3/20] L_R003S03C02         MISS=  6.55%  FA=  3.40%  CONF=  7.15%  DER= 17.09%
+[4/20] L_R003S04C02         MISS=  4.34%  FA=  4.89%  CONF=  2.33%  DER= 11.56%
+[5/20] L_R004S01C01         MISS=  1.93%  FA=  3.44%  CONF=  1.60%  DER=  6.96%
+[6/20] L_R004S02C01         MISS=  2.38%  FA=  4.42%  CONF=  4.73%  DER= 11.52%
+[7/20] L_R004S03C01         MISS=  3.09%  FA=  4.10%  CONF=  5.07%  DER= 12.25%
+[8/20] L_R004S06C01         MISS=  2.30%  FA=  1.46%  CONF=  6.07%  DER=  9.84%
+[9/20] M_R003S01C01         MISS=  4.27%  FA=  4.69%  CONF=  4.04%  DER= 13.00%
+[10/20] M_R003S02C01         MISS=  6.03%  FA=  2.42%  CONF=  2.93%  DER= 11.38%
+[11/20] M_R003S04C01         MISS=  2.77%  FA= 11.19%  CONF=  4.90%  DER= 18.86%
+[12/20] M_R003S05C01         MISS=  4.02%  FA=  8.12%  CONF=  4.07%  DER= 16.21%
+[13/20] S_R003S01C01         MISS=  3.09%  FA=  4.99%  CONF=  4.38%  DER= 12.46%
+[14/20] S_R003S02C01         MISS=  4.51%  FA=  3.26%  CONF=  3.14%  DER= 10.91%
+[15/20] S_R003S03C01         MISS=  3.58%  FA=  4.87%  CONF=  2.44%  DER= 10.89%
+[16/20] S_R003S04C01         MISS=  7.46%  FA=  2.96%  CONF=  5.15%  DER= 15.56%
+[17/20] S_R004S01C01         MISS=  4.16%  FA=  1.25%  CONF=  0.96%  DER=  6.37%
+[18/20] S_R004S02C01         MISS=  2.33%  FA=  1.70%  CONF=  1.59%  DER=  5.63%
+[19/20] S_R004S03C01         MISS=  2.08%  FA=  0.69%  CONF=  0.05%  DER=  2.81%
+[20/20] S_R004S04C01         MISS=  1.14%  FA=  1.75%  CONF=  1.82%  DER=  4.72%
+
+MISS=3.79%  FA=3.93%  CONF=3.57%  DER=11.30%
+scores -> experiments\output\merge\aishell4_test_benchmark_speaker_3.1\thr0.9\scores.csv
+elapsed: 13s
+
+--- merge alimeeting_far_test_benchmark_speaker_community_1 thr=0.7 --- 16:52:03
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.7
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.7\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[3/20] R8004_M8005_MS803    speakers 4 -> 1  (['SPEAKER_00', 'SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_00)
+[4/20] R8004_M8006_MS805    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[5/20] R8005_M8007_MS806    speakers 4 -> 1  (['SPEAKER_00', 'SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[6/20] R8005_M8008_MS806    speakers 4 -> 4
+[7/20] R8005_M8009_MS802    speakers 4 -> 1  (['SPEAKER_00', 'SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_00)
+[8/20] R8006_M8012_MS803    speakers 4 -> 3  (['SPEAKER_01', 'SPEAKER_02'] -> SPEAKER_01)
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 3 -> 3
+[11/20] R8008_M8016_MS808    speakers 3 -> 3
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 1  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_00)
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.7\rttm
+elapsed: 227s
+
+--- score alimeeting_far_test_benchmark_speaker_community_1 thr=0.7 --- 16:55:50
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  8.93%  DER= 21.95%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 30.55%  DER= 50.54%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 53.62%  DER= 65.57%
+[4/20] R8004_M8006_MS805    MISS= 21.33%  FA=  2.87%  CONF= 26.59%  DER= 50.78%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 55.27%  DER= 76.03%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.34%  CONF=  7.76%  DER= 19.13%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF= 47.90%  DER= 72.06%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF= 22.39%  DER= 40.72%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  3.17%  DER= 16.64%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  3.82%  DER= 19.34%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF=  4.17%  DER= 17.14%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.76%  DER= 13.15%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.61%  DER=  7.99%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.30%  DER= 11.54%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.88%  DER= 10.67%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.19%  DER=  5.56%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF= 27.17%  DER= 32.75%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.25%  DER=  7.79%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  2.02%  DER= 12.90%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.25%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=18.84%  DER=32.96%
+scores -> experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.7\scores.csv
+elapsed: 21s
+
+--- merge alimeeting_far_test_benchmark_speaker_community_1 thr=0.8 --- 16:56:11
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.8
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.8\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_03)
+[3/20] R8004_M8005_MS803    speakers 4 -> 4
+[4/20] R8004_M8006_MS805    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[5/20] R8005_M8007_MS806    speakers 4 -> 3  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[6/20] R8005_M8008_MS806    speakers 4 -> 4
+[7/20] R8005_M8009_MS802    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[8/20] R8006_M8012_MS803    speakers 4 -> 4
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 3 -> 3
+[11/20] R8008_M8016_MS808    speakers 3 -> 3
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 2
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.8\rttm
+elapsed: 196s
+
+--- score alimeeting_far_test_benchmark_speaker_community_1 thr=0.8 --- 16:59:27
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  8.93%  DER= 21.95%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 30.55%  DER= 50.54%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 10.97%  DER= 22.92%
+[4/20] R8004_M8006_MS805    MISS= 21.33%  FA=  2.87%  CONF= 26.59%  DER= 50.78%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 26.27%  DER= 47.03%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.34%  CONF=  7.76%  DER= 19.13%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF= 26.97%  DER= 51.14%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF=  8.72%  DER= 27.05%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  3.17%  DER= 16.64%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  3.82%  DER= 19.34%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF=  4.17%  DER= 17.14%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.76%  DER= 13.15%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.61%  DER=  7.99%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.30%  DER= 11.54%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.88%  DER= 10.67%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.19%  DER=  5.56%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF=  0.71%  DER=  6.30%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.25%  DER=  7.79%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  2.02%  DER= 12.90%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.25%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=10.77%  DER=24.89%
+scores -> experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.8\scores.csv
+elapsed: 22s
+
+--- merge alimeeting_far_test_benchmark_speaker_community_1 thr=0.9 --- 16:59:49
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.9
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.9\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 4 -> 3  (['SPEAKER_01', 'SPEAKER_03'] -> SPEAKER_03)
+[3/20] R8004_M8005_MS803    speakers 4 -> 4
+[4/20] R8004_M8006_MS805    speakers 4 -> 4
+[5/20] R8005_M8007_MS806    speakers 4 -> 4
+[6/20] R8005_M8008_MS806    speakers 4 -> 4
+[7/20] R8005_M8009_MS802    speakers 4 -> 4
+[8/20] R8006_M8012_MS803    speakers 4 -> 4
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 3 -> 3
+[11/20] R8008_M8016_MS808    speakers 3 -> 3
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 2
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.9\rttm
+elapsed: 190s
+
+--- score alimeeting_far_test_benchmark_speaker_community_1 thr=0.9 --- 17:02:59
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  8.93%  DER= 21.95%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 14.47%  DER= 34.47%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 10.97%  DER= 22.92%
+[4/20] R8004_M8006_MS805    MISS= 21.33%  FA=  2.87%  CONF=  9.57%  DER= 33.77%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 10.81%  DER= 31.56%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.34%  CONF=  7.76%  DER= 19.13%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF=  9.01%  DER= 33.17%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF=  8.72%  DER= 27.05%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  3.17%  DER= 16.64%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  3.82%  DER= 19.34%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF=  4.17%  DER= 17.14%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.76%  DER= 13.15%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.61%  DER=  7.99%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.30%  DER= 11.54%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.88%  DER= 10.67%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.19%  DER=  5.56%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF=  0.71%  DER=  6.30%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.25%  DER=  7.79%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  2.02%  DER= 12.90%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.25%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=6.05%  DER=20.17%
+scores -> experiments\output\merge\alimeeting_far_test_benchmark_speaker_community_1\thr0.9\scores.csv
+elapsed: 18s
+
+--- merge alimeeting_far_test_benchmark_speaker_3.1 thr=0.7 --- 17:03:17
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.7
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.7\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 2 -> 1  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_01)
+[3/20] R8004_M8005_MS803    speakers 4 -> 2  (['SPEAKER_00', 'SPEAKER_01', 'SPEAKER_02'] -> SPEAKER_00)
+[4/20] R8004_M8006_MS805    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[5/20] R8005_M8007_MS806    speakers 3 -> 1  (['SPEAKER_00', 'SPEAKER_01', 'SPEAKER_02'] -> SPEAKER_02)
+[6/20] R8005_M8008_MS806    speakers 4 -> 4
+[7/20] R8005_M8009_MS802    speakers 4 -> 1  (['SPEAKER_00', 'SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_00)
+[8/20] R8006_M8012_MS803    speakers 4 -> 3  (['SPEAKER_01', 'SPEAKER_02'] -> SPEAKER_01)
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 4 -> 3  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_01)
+[11/20] R8008_M8016_MS808    speakers 2 -> 2
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 1  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_00)
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.7\rttm
+elapsed: 185s
+
+--- score alimeeting_far_test_benchmark_speaker_3.1 thr=0.7 --- 17:06:22
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  9.14%  DER= 22.15%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 40.33%  DER= 60.32%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 46.02%  DER= 57.97%
+[4/20] R8004_M8006_MS805    MISS= 21.32%  FA=  2.87%  CONF= 26.20%  DER= 50.40%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 55.27%  DER= 76.03%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.33%  CONF=  7.97%  DER= 19.34%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF= 47.90%  DER= 72.06%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF= 21.86%  DER= 40.19%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  2.62%  DER= 16.09%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  4.86%  DER= 20.38%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF= 36.43%  DER= 49.40%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.55%  DER= 12.94%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.57%  DER=  7.95%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.23%  DER= 11.48%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.73%  DER= 10.51%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.20%  DER=  5.57%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF= 27.17%  DER= 32.75%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.38%  DER=  7.91%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  1.83%  DER= 12.71%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.26%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=20.25%  DER=34.37%
+scores -> experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.7\scores.csv
+elapsed: 25s
+
+--- merge alimeeting_far_test_benchmark_speaker_3.1 thr=0.8 --- 17:06:47
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.8
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.8\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 2 -> 1  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_01)
+[3/20] R8004_M8005_MS803    speakers 4 -> 4
+[4/20] R8004_M8006_MS805    speakers 4 -> 3  (['SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_02)
+[5/20] R8005_M8007_MS806    speakers 3 -> 2  (['SPEAKER_00', 'SPEAKER_02'] -> SPEAKER_02)
+[6/20] R8005_M8008_MS806    speakers 4 -> 4
+[7/20] R8005_M8009_MS802    speakers 4 -> 2  (['SPEAKER_01', 'SPEAKER_02', 'SPEAKER_03'] -> SPEAKER_01)
+[8/20] R8006_M8012_MS803    speakers 4 -> 4
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 4 -> 3  (['SPEAKER_00', 'SPEAKER_01'] -> SPEAKER_01)
+[11/20] R8008_M8016_MS808    speakers 2 -> 2
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 2
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.8\rttm
+elapsed: 231s
+
+--- score alimeeting_far_test_benchmark_speaker_3.1 thr=0.8 --- 17:10:39
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  9.14%  DER= 22.15%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 40.33%  DER= 60.32%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 10.94%  DER= 22.90%
+[4/20] R8004_M8006_MS805    MISS= 21.32%  FA=  2.87%  CONF= 12.71%  DER= 36.91%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 39.53%  DER= 60.29%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.33%  CONF=  7.97%  DER= 19.34%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF= 26.84%  DER= 51.00%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF=  8.98%  DER= 27.31%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  2.62%  DER= 16.09%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  4.86%  DER= 20.38%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF= 36.43%  DER= 49.40%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.55%  DER= 12.94%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.57%  DER=  7.95%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.23%  DER= 11.48%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.73%  DER= 10.51%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.20%  DER=  5.57%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF=  0.57%  DER=  6.15%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.38%  DER=  7.91%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  1.83%  DER= 12.71%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.26%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=12.46%  DER=26.58%
+scores -> experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.8\scores.csv
+elapsed: 22s
+
+--- merge alimeeting_far_test_benchmark_speaker_3.1 thr=0.9 --- 17:11:00
+embedding : pyannote/wespeaker-voxceleb-resnet34-LM
+device    : cuda
+threshold : 0.9
+output    : C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.9\rttm
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/20] R8002_M8002_MS802    speakers 4 -> 4
+[2/20] R8002_M8003_MS803    speakers 2 -> 2
+[3/20] R8004_M8005_MS803    speakers 4 -> 4
+[4/20] R8004_M8006_MS805    speakers 4 -> 4
+[5/20] R8005_M8007_MS806    speakers 3 -> 3
+[6/20] R8005_M8008_MS806    speakers 4 -> 4
+[7/20] R8005_M8009_MS802    speakers 4 -> 4
+[8/20] R8006_M8012_MS803    speakers 4 -> 4
+[9/20] R8008_M8014_MS807    speakers 3 -> 3
+[10/20] R8008_M8015_MS808    speakers 4 -> 4
+[11/20] R8008_M8016_MS808    speakers 2 -> 2
+[12/20] R8008_M8017_MS808    speakers 3 -> 3
+[13/20] R8009_M8021_MS810    speakers 2 -> 2
+[14/20] R8009_M8022_MS810    speakers 2 -> 2
+[15/20] R8009_M8023_MS811    speakers 2 -> 2
+[16/20] R8009_M8024_MS811    speakers 2 -> 2
+[17/20] R8009_M8025_MS811    speakers 2 -> 2
+[18/20] R8009_M8026_MS812    speakers 2 -> 2
+[19/20] R8009_M8027_MS812    speakers 2 -> 2
+[20/20] R8009_M8028_MS812    speakers 2 -> 2
+
+merged RTTMs -> C:\Users\xuptd\Desktop\CMB-TEST\speaker-pyannote\experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.9\rttm
+elapsed: 214s
+
+--- score alimeeting_far_test_benchmark_speaker_3.1 thr=0.9 --- 17:14:35
+[1/20] R8002_M8002_MS802    MISS=  9.42%  FA=  3.60%  CONF=  9.14%  DER= 22.15%
+[2/20] R8002_M8003_MS803    MISS= 16.42%  FA=  3.57%  CONF= 28.67%  DER= 48.66%
+[3/20] R8004_M8005_MS803    MISS=  7.40%  FA=  4.55%  CONF= 10.94%  DER= 22.90%
+[4/20] R8004_M8006_MS805    MISS= 21.32%  FA=  2.87%  CONF=  9.26%  DER= 33.46%
+[5/20] R8005_M8007_MS806    MISS= 17.94%  FA=  2.82%  CONF= 23.27%  DER= 44.02%
+[6/20] R8005_M8008_MS806    MISS=  7.03%  FA=  4.33%  CONF=  7.97%  DER= 19.34%
+[7/20] R8005_M8009_MS802    MISS= 20.87%  FA=  3.29%  CONF=  9.90%  DER= 34.07%
+[8/20] R8006_M8012_MS803    MISS=  8.15%  FA= 10.18%  CONF=  8.98%  DER= 27.31%
+[9/20] R8008_M8014_MS807    MISS=  6.30%  FA=  7.16%  CONF=  2.62%  DER= 16.09%
+[10/20] R8008_M8015_MS808    MISS=  9.95%  FA=  5.57%  CONF=  7.92%  DER= 23.44%
+[11/20] R8008_M8016_MS808    MISS=  7.67%  FA=  5.30%  CONF= 36.43%  DER= 49.40%
+[12/20] R8008_M8017_MS808    MISS=  6.35%  FA=  5.04%  CONF=  1.55%  DER= 12.94%
+[13/20] R8009_M8021_MS810    MISS=  4.42%  FA=  2.95%  CONF=  0.57%  DER=  7.95%
+[14/20] R8009_M8022_MS810    MISS=  4.74%  FA=  1.50%  CONF=  5.23%  DER= 11.48%
+[15/20] R8009_M8023_MS811    MISS=  2.89%  FA=  6.89%  CONF=  0.73%  DER= 10.51%
+[16/20] R8009_M8024_MS811    MISS=  1.89%  FA=  3.49%  CONF=  0.20%  DER=  5.57%
+[17/20] R8009_M8025_MS811    MISS=  3.30%  FA=  2.29%  CONF=  0.57%  DER=  6.15%
+[18/20] R8009_M8026_MS812    MISS=  5.82%  FA=  1.72%  CONF=  0.38%  DER=  7.91%
+[19/20] R8009_M8027_MS812    MISS=  3.92%  FA=  6.96%  CONF=  1.83%  DER= 12.71%
+[20/20] R8009_M8028_MS812    MISS=  3.73%  FA=  4.86%  CONF=  0.26%  DER=  8.84%
+
+MISS=9.80%  FA=4.32%  CONF=9.27%  DER=23.38%
+scores -> experiments\output\merge\alimeeting_far_test_benchmark_speaker_3.1\thr0.9\scores.csv
+elapsed: 15s
+=== E2 done 2026-12-04T17:14:50.4202335+08:00 ===
